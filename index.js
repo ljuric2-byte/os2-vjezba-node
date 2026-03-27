@@ -1,1 +1,1 @@
-console.log('Pozdrav david!');
+console.log("Hello, RUS!");
